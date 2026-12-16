@@ -1892,7 +1892,7 @@ nonisolated extension Grpc_ServiceConfig_MethodConfig: SwiftProtobuf.Message, Sw
         var hadOneofValue = false
         if let current = self.retryOrHedgingPolicy {
           hadOneofValue = true
-          if case .retryPolicy(let m) = current {v = m}
+          if case .retryPolicy(let m) = current {v = m; self.retryOrHedgingPolicy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -1905,7 +1905,7 @@ nonisolated extension Grpc_ServiceConfig_MethodConfig: SwiftProtobuf.Message, Sw
         var hadOneofValue = false
         if let current = self.retryOrHedgingPolicy {
           hadOneofValue = true
-          if case .hedgingPolicy(let m) = current {v = m}
+          if case .hedgingPolicy(let m) = current {v = m; self.retryOrHedgingPolicy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3030,7 +3030,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .roundRobin(let m) = current {v = m}
+          if case .roundRobin(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3043,7 +3043,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xds(let m) = current {v = m}
+          if case .xds(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3056,7 +3056,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .grpclb(let m) = current {v = m}
+          if case .grpclb(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3069,7 +3069,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .pickFirst(let m) = current {v = m}
+          if case .pickFirst(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3082,7 +3082,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xdsExperimental(let m) = current {v = m}
+          if case .xdsExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3095,7 +3095,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .cdsExperimental(let m) = current {v = m}
+          if case .cdsExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3108,7 +3108,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .edsExperimental(let m) = current {v = m}
+          if case .edsExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3121,7 +3121,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .lrsExperimental(let m) = current {v = m}
+          if case .lrsExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3134,7 +3134,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .priorityExperimental(let m) = current {v = m}
+          if case .priorityExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3147,7 +3147,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .weightedTargetExperimental(let m) = current {v = m}
+          if case .weightedTargetExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3160,7 +3160,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xdsClusterResolverExperimental(let m) = current {v = m}
+          if case .xdsClusterResolverExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3173,7 +3173,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xdsClusterImplExperimental(let m) = current {v = m}
+          if case .xdsClusterImplExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3186,7 +3186,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .ringHashExperimental(let m) = current {v = m}
+          if case .ringHashExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3199,7 +3199,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xdsClusterManagerExperimental(let m) = current {v = m}
+          if case .xdsClusterManagerExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3212,7 +3212,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .outlierDetection(let m) = current {v = m}
+          if case .outlierDetection(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3225,7 +3225,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .xdsWrrLocalityExperimental(let m) = current {v = m}
+          if case .xdsWrrLocalityExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3238,7 +3238,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .leastRequestExperimental(let m) = current {v = m}
+          if case .leastRequestExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3251,7 +3251,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .overrideHostExperimental(let m) = current {v = m}
+          if case .overrideHostExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3264,7 +3264,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .rls(let m) = current {v = m}
+          if case .rls(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3277,7 +3277,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .weightedRoundRobin(let m) = current {v = m}
+          if case .weightedRoundRobin(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
@@ -3290,7 +3290,7 @@ nonisolated extension Grpc_ServiceConfig_LoadBalancingConfig: SwiftProtobuf.Mess
         var hadOneofValue = false
         if let current = self.policy {
           hadOneofValue = true
-          if case .randomSubsettingExperimental(let m) = current {v = m}
+          if case .randomSubsettingExperimental(let m) = current {v = m; self.policy = nil}
         }
         try decoder.decodeSingularMessageField(value: &v)
         if let v = v {
