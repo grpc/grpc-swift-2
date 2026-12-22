@@ -1,4 +1,4 @@
-// swift-tools-version:6.1
+// swift-tools-version:6.2
 /*
  * Copyright 2023, gRPC Authors All rights reserved.
  *
