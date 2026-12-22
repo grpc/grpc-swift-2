@@ -24,7 +24,7 @@ The following snippet contains a Swift Package manifest to use gRPC Swift v2.x w
 the SwiftNIO-based transport and SwiftProtobuf serialization:
 
 ```swift
-// swift-tools-version: 6.1
+// swift-tools-version: 6.2
 import PackageDescription
 
 let package = Package(
