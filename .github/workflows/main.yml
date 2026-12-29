@@ -14,9 +14,9 @@ jobs:
     name: Unit tests
     uses: apple/swift-nio/.github/workflows/unit_tests.yml@main
     with:
+      linux_6_1_enabled: false
       linux_5_9_enabled: false
       linux_5_10_enabled: false
-      linux_6_1_arguments_override: "--explicit-target-dependency-import-check error -Xswiftc -warnings-as-errors -Xswiftc -require-explicit-availability"
       linux_6_2_arguments_override: "--explicit-target-dependency-import-check error -Xswiftc -warnings-as-errors -Xswiftc -require-explicit-availability"
       linux_6_3_arguments_override: "--explicit-target-dependency-import-check error -Xswiftc -warnings-as-errors -Xswiftc -require-explicit-availability"
       linux_nightly_next_arguments_override: "--explicit-target-dependency-import-check error -Xswiftc -require-explicit-availability"
@@ -26,6 +26,7 @@ jobs:
     name: Benchmarks
     uses: apple/swift-nio/.github/workflows/benchmarks.yml@main
     with:
+      linux_6_1_enabled: false
       benchmark_package_path: "IntegrationTests/Benchmarks"
       linux_5_9_enabled: false
       linux_5_10_enabled: false
@@ -38,4 +39,5 @@ jobs:
     name: Release builds
     uses: apple/swift-nio/.github/workflows/release_builds.yml@main
     with:
+      linux_6_1_enabled: false
       linux_5_10_enabled: false

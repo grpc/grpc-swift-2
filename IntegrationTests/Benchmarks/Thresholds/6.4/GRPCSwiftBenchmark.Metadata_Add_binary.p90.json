@@ -1,0 +1,7 @@
+{
+  "mallocCountTotal" : 21,
+  "readSyscalls" : 0,
+  "releaseCount" : 1085,
+  "retainCount" : 2006,
+  "writeSyscalls" : 0
+}
